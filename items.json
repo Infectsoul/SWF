@@ -25757,6 +25757,12 @@
             "cheese": 1000,
             "fraise": 100,
             "collector": true
+        },
+        "104": {
+            "name": "Falling Star",
+            "cheese": 1000,
+            "fraise": 100,
+            "collector": true
         }
     },
     "Hair_style": {
@@ -37936,6 +37942,12 @@
             "cheese": 1500,
             "fraise": 50,
             "collector": true
+        },
+        "92": {
+            "name": "Shooting Star",
+            "cheese": 1500,
+            "fraise": 50,
+            "collector": true
         }
     },
     "Long_plank": {
@@ -38499,6 +38511,12 @@
         },
         "94": {
             "name": "Spider",
+            "cheese": 3000,
+            "fraise": 100,
+            "collector": true
+        },
+        "95": {
+            "name": "Shooting Star",
             "cheese": 3000,
             "fraise": 100,
             "collector": true
@@ -39493,6 +39511,12 @@
         },
         "96": {
             "name": "Lantern",
+            "cheese": 3000,
+            "fraise": 100,
+            "collector": true
+        },
+        "97": {
+            "name": "Shooting Star",
             "cheese": 3000,
             "fraise": 100,
             "collector": true
